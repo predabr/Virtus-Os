@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Bem-vindo ao Virtus OS
+GenericName=Assistente Inicial do Virtus OS
+Comment=Configure rede, visual, drivers GPU e launchers favoritos no primeiro boot
+Exec=virtus-welcome
+Icon=virtus-os
+Terminal=false
+Categories=System;Settings;
+Keywords=welcome;oobe;virtus;driver;setup;
+StartupNotify=true

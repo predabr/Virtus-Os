@@ -1,0 +1,17 @@
+[General]
+BrowserApplication=brave-browser.desktop
+ColorScheme=VirtusDark
+Name=Virtus Dark
+font=Inter,10,-1,5,400,0,0,0,0,0
+fixed=JetBrains Mono,10,-1,5,400,0,0,0,0,0
+menuFont=Inter,10,-1,5,400,0,0,0,0,0
+smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
+toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
+
+[Icons]
+Theme=Papirus-Dark
+
+[KDE]
+LookAndFeelPackage=org.virtusos.desktop
+SingleClick=false
+widgetStyle=Breeze

@@ -1,0 +1,73 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Virtus OS Official OTA Updater (predabr/Virtus-Os)
+URL="https://codeload.github.com/predabr/Virtus-Os/tar.gz/refs/heads/main"
+NEW_VERSION="latest"
+
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        --url)
+            URL="${2:-$URL}"
+            shift 2
+            ;;
+        --version)
+            NEW_VERSION="${2:-$NEW_VERSION}"
+            shift 2
+            ;;
+        *)
+            shift
+            ;;
+    esac
+done
+
+if [[ "${EUID}" -ne 0 ]]; then
+    echo "Erro: execute como root (ex.: pkexec virtus-update)." >&2
+    exit 1
+fi
+
+TMP_DIR="$(mktemp -d)"
+cleanup() {
+    rm -rf "${TMP_DIR}"
+}
+trap cleanup EXIT
+
+TARBALL="${TMP_DIR}/virtus-ota.tar.gz"
+EXTRACT_DIR="${TMP_DIR}/src"
+mkdir -p "${EXTRACT_DIR}"
+
+echo "[virtus-update] Baixando atualização de ${URL}..."
+curl -fsSL "${URL}" -o "${TARBALL}"
+tar -xzf "${TARBALL}" -C "${EXTRACT_DIR}"
+
+SRC_ROOT="$(find "${EXTRACT_DIR}" -mindepth 1 -maxdepth 1 -type d | head -n1)"
+if [[ -z "${SRC_ROOT}" || ! -d "${SRC_ROOT}/apps" || ! -d "${SRC_ROOT}/theme" ]]; then
+    echo "Erro: pacote OTA inválido (diretórios apps/ e theme/ ausentes)." >&2
+    exit 1
+fi
+
+echo "[virtus-update] Aplicando apps nativos e assets em /opt/virtus..."
+mkdir -p /opt/virtus/apps /opt/virtus/assets /opt/virtus/theme/icons
+cp -a "${SRC_ROOT}/apps/." /opt/virtus/apps/
+cp -a "${SRC_ROOT}/theme/assets/." /opt/virtus/assets/ 2>/dev/null || true
+cp -a "${SRC_ROOT}/theme/icons/." /opt/virtus/theme/icons/ 2>/dev/null || true
+
+chmod +x /opt/virtus/apps/virtus-store/virtus_store.py 2>/dev/null || true
+chmod +x /opt/virtus/apps/virtus-hub/virtus_hub.py 2>/dev/null || true
+chmod +x /opt/virtus/apps/virtus-installer/virtus_installer.py 2>/dev/null || true
+chmod +x /opt/virtus/apps/virtus-installer/install_backend.sh 2>/dev/null || true
+chmod +x /opt/virtus/apps/virtus-welcome/virtus_welcome.py 2>/dev/null || true
+
+if [[ -d "${SRC_ROOT}/theme/plasma/look-and-feel/org.virtusos.desktop" ]]; then
+    mkdir -p /usr/share/plasma/look-and-feel
+    cp -a "${SRC_ROOT}/theme/plasma/look-and-feel/org.virtusos.desktop" /usr/share/plasma/look-and-feel/
+fi
+
+mkdir -p /usr/share/icons/hicolor/scalable/apps /usr/share/icons/hicolor/128x128/apps
+cp -a "${SRC_ROOT}/theme/icons/"*.svg /usr/share/icons/hicolor/scalable/apps/ 2>/dev/null || true
+cp -a "${SRC_ROOT}/theme/icons/apps/"*.svg /usr/share/icons/hicolor/scalable/apps/ 2>/dev/null || true
+cp -a "${SRC_ROOT}/theme/icons/apps/"*.png /usr/share/icons/hicolor/128x128/apps/ 2>/dev/null || true
+gtk-update-icon-cache -f /usr/share/icons/hicolor 2>/dev/null || true
+
+printf "%s\n" "${NEW_VERSION}" > /opt/virtus/VERSION
+echo "[virtus-update] Virtus OS atualizado para ${NEW_VERSION}!"

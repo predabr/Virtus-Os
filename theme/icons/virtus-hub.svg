@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="hubBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131724"/>
+      <stop offset="100%" stop-color="#241D48"/>
+    </linearGradient>
+    <linearGradient id="hubGauge" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#27C93F"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#hubBg)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="6"/>
+
+  <!-- Performance Gauge Arc -->
+  <circle cx="256" cy="256" r="144" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="20"/>
+  <path d="M 154 358 A 144 144 0 1 1 358 358" fill="none" stroke="url(#hubGauge)" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- Virtus V Core -->
+  <path d="M188 202 L256 322 L324 202 L288 202 L256 262 L224 202 Z" fill="#F8FAFC"/>
+</svg>

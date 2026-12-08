@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Virtus OS Team"
+      }
+    ],
+    "Id": "VirtusNeon",
+    "License": "CC-BY-SA-4.0",
+    "Name": "Virtus Neon"
+  }
+}

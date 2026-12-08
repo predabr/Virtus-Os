@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Instalar Virtus OS
+GenericName=Instalador do Sistema Virtus OS
+Comment=Instale o Virtus OS no seu SSD ou HD em poucos passos
+Exec=virtus-installer
+Icon=virtus-os
+Terminal=false
+Categories=System;Settings;
+Keywords=install;instalar;virtus;setup;os;
+StartupNotify=true

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Virtus Store
+GenericName=Loja de Jogos e Apps
+Comment=Instale jogos, launchers, emuladores, Flatpaks e pacotes .deb em 1 clique
+Exec=virtus-store %f
+Icon=virtus-store
+Terminal=false
+Categories=System;PackageManager;Game;
+MimeType=application/vnd.debian.binary-package;
+Keywords=store;loja;games;jogos;flatpak;flathub;deb;apt;virtus;
+StartupNotify=true

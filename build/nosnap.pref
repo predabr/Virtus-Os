@@ -1,0 +1,4 @@
+# Bloqueia instalação do Snapd para manter o Virtus OS rápido e limpo
+Package: snapd
+Pin: release a=*
+Pin-Priority: -10

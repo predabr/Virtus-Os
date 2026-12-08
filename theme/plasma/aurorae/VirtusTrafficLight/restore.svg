@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" viewBox="0 0 80 20">
+  <!-- active-center -->
+  <g id="active-center">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#27C93F" stroke="#1AAB29" stroke-width="0.75"/>
+  </g>
+  <!-- hover-center -->
+  <g id="hover-center" transform="translate(20,0)">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#3CE054" stroke="#1AAB29" stroke-width="0.75"/>
+    <rect x="7.2" y="7.2" width="5.6" height="5.6" rx="1" fill="none" stroke="#082E0E" stroke-width="1.5"/>
+  </g>
+  <!-- pressed-center -->
+  <g id="pressed-center" transform="translate(40,0)">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#1FA833" stroke="#168726" stroke-width="0.75"/>
+    <rect x="7.2" y="7.2" width="5.6" height="5.6" rx="1" fill="none" stroke="#051F09" stroke-width="1.5"/>
+  </g>
+  <!-- inactive-center -->
+  <g id="inactive-center" transform="translate(60,0)">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#3B4258" stroke="#2B3042" stroke-width="0.75"/>
+  </g>
+</svg>

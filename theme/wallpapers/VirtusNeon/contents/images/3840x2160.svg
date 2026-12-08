@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <radialGradient id="bgGlow1" cx="22%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#1E163E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070910" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="80%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#082438" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070910" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="virtusGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7C5CFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="3840" height="2160" fill="#070910"/>
+  <rect width="3840" height="2160" fill="url(#bgGlow1)"/>
+  <rect width="3840" height="2160" fill="url(#bgGlow2)"/>
+
+  <!-- Subtle futuristic horizon waves -->
+  <path d="M0 1520 Q 960 1320 1920 1480 T 3840 1360" fill="none" stroke="url(#lineGrad)" stroke-width="2.5"/>
+  <path d="M0 1580 Q 960 1380 1920 1540 T 3840 1420" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" opacity="0.65"/>
+
+  <!-- Minimalist geometric V emblem -->
+  <g transform="translate(1920, 1040)" opacity="0.22">
+    <circle cx="0" cy="0" r="290" fill="none" stroke="url(#virtusGrad)" stroke-width="2" opacity="0.35"/>
+    <circle cx="0" cy="0" r="245" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.10"/>
+    <path d="M-120 -105 L0 135 L120 -105 L72 -105 L0 42 L-72 -105 Z" fill="url(#virtusGrad)"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Virtus Hub
+GenericName=Central Gamer do Virtus OS
+Comment=Verifique hardware, drivers, performance e animações do Virtus OS
+Exec=virtus-hub
+Icon=virtus-hub
+Terminal=false
+Categories=System;Settings;Game;
+Keywords=virtus;hub;gaming;performance;drivers;theme;
+StartupNotify=true

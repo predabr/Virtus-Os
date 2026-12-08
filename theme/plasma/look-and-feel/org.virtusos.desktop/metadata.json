@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Virtus OS Team"
+      }
+    ],
+    "Description": "Tema global minimalista dark glass gamer para o Virtus OS",
+    "Id": "org.virtusos.desktop",
+    "License": "GPL-3.0",
+    "Name": "Virtus OS Dark",
+    "Version": "0.1.0"
+  }
+}

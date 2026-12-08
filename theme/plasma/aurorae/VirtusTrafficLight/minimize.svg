@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" viewBox="0 0 80 20">
+  <!-- active-center -->
+  <g id="active-center">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#FFBD2E" stroke="#DEA123" stroke-width="0.75"/>
+  </g>
+  <!-- hover-center -->
+  <g id="hover-center" transform="translate(20,0)">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#FFCA4D" stroke="#DEA123" stroke-width="0.75"/>
+    <path d="M6.5 10 L13.5 10" stroke="#332200" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <!-- pressed-center -->
+  <g id="pressed-center" transform="translate(40,0)">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#D99B1F" stroke="#B88014" stroke-width="0.75"/>
+    <path d="M6.5 10 L13.5 10" stroke="#241700" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <!-- inactive-center -->
+  <g id="inactive-center" transform="translate(60,0)">
+    <rect x="0" y="0" width="20" height="20" fill="none"/>
+    <circle cx="10" cy="10" r="7" fill="#3B4258" stroke="#2B3042" stroke-width="0.75"/>
+  </g>
+</svg>

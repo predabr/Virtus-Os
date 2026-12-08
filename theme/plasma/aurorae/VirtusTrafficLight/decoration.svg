@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120">
+  <!-- Active Window Frame -->
+  <rect id="decoration-topleft" x="0" y="0" width="12" height="32" rx="10" fill="#131724" fill-opacity="0.94"/>
+  <rect id="decoration-top" x="12" y="0" width="76" height="32" fill="#131724" fill-opacity="0.94"/>
+  <rect id="decoration-topright" x="88" y="0" width="12" height="32" rx="10" fill="#131724" fill-opacity="0.94"/>
+
+  <rect id="decoration-left" x="0" y="32" width="12" height="56" fill="#0E111B" fill-opacity="0.94"/>
+  <rect id="decoration-center" x="12" y="32" width="76" height="56" fill="#0B0D14" fill-opacity="0.94"/>
+  <rect id="decoration-right" x="88" y="32" width="12" height="56" fill="#0E111B" fill-opacity="0.94"/>
+
+  <rect id="decoration-bottomleft" x="0" y="88" width="12" height="12" rx="8" fill="#0E111B" fill-opacity="0.94"/>
+  <rect id="decoration-bottom" x="12" y="88" width="76" height="12" fill="#0E111B" fill-opacity="0.94"/>
+  <rect id="decoration-bottomright" x="88" y="88" width="12" height="12" rx="8" fill="#0E111B" fill-opacity="0.94"/>
+
+  <!-- Subtle top highlight -->
+  <line x1="8" y1="0.5" x2="92" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Inactive Window Frame -->
+  <rect id="decoration-inactive-topleft" x="110" y="0" width="12" height="32" rx="10" fill="#0E111B" fill-opacity="0.88"/>
+  <rect id="decoration-inactive-top" x="122" y="0" width="76" height="32" fill="#0E111B" fill-opacity="0.88"/>
+  <rect id="decoration-inactive-topright" x="198" y="0" width="12" height="32" rx="10" fill="#0E111B" fill-opacity="0.88"/>
+
+  <rect id="decoration-inactive-left" x="110" y="32" width="12" height="56" fill="#0B0D14" fill-opacity="0.88"/>
+  <rect id="decoration-inactive-center" x="122" y="32" width="76" height="56" fill="#0B0D14" fill-opacity="0.88"/>
+  <rect id="decoration-inactive-right" x="198" y="32" width="12" height="56" fill="#0B0D14" fill-opacity="0.88"/>
+
+  <rect id="decoration-inactive-bottomleft" x="110" y="88" width="12" height="12" rx="8" fill="#0B0D14" fill-opacity="0.88"/>
+  <rect id="decoration-inactive-bottom" x="122" y="88" width="76" height="12" fill="#0B0D14" fill-opacity="0.88"/>
+  <rect id="decoration-inactive-bottomright" x="198" y="88" width="12" height="12" rx="8" fill="#0B0D14" fill-opacity="0.88"/>
+</svg>

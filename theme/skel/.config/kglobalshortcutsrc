@@ -1,0 +1,12 @@
+[kwin][Global Shortcuts]
+Overview=Meta+W,Meta+W,Toggle Overview
+
+[services][org.kde.spectacle.desktop]
+FullScreenScreenShot=Shift+Print
+RectangularRegionScreenShot=Print
+
+[services][virtus-hub.desktop]
+_launch=Ctrl+Shift+Esc
+
+[services][org.kde.plasma-systemmonitor.desktop]
+_launch=Meta+Esc

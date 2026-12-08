@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Virtus Boot
+Description=Minimalist glowing boot animation for Virtus OS
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/virtus-boot
+ScriptFile=/usr/share/plymouth/themes/virtus-boot/virtus-boot.script

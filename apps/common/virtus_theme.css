@@ -1,0 +1,1219 @@
+/* Virtus OS Design System — LordOS Cosmic-Indigo Minimalist Controls */
+
+window.virtus-window {
+    background-color: #0F0E1F;
+    color: #F4F2FF;
+}
+
+headerbar.virtus-headerbar {
+    background-color: #0D0C1B;
+    border-bottom: 1px solid #26244A;
+    padding: 6px 12px;
+    min-height: 46px;
+}
+
+.virtus-traffic-box {
+    padding: 2px 4px;
+}
+
+button.traffic-btn {
+    min-width: 13px;
+    min-height: 13px;
+    padding: 0;
+    margin: 0 3px;
+    border-radius: 9999px;
+    border: 1px solid rgba(0, 0, 0, 0.35);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+    transition: all 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+button.traffic-btn label.traffic-glyph {
+    font-size: 9px;
+    font-weight: 800;
+    color: rgba(15, 14, 31, 0.92);
+    opacity: 0;
+    transition: opacity 120ms ease;
+}
+
+.virtus-traffic-box:hover button.traffic-btn label.traffic-glyph,
+button.traffic-btn:hover label.traffic-glyph {
+    opacity: 1;
+}
+
+button.traffic-close { background-color: #FF5F56; }
+button.traffic-close:hover { background-color: #FF7870; box-shadow: 0 0 7px rgba(255, 95, 86, 0.55); }
+
+button.traffic-minimize { background-color: #FFBD2E; }
+button.traffic-minimize:hover { background-color: #FFD05B; box-shadow: 0 0 7px rgba(255, 189, 46, 0.55); }
+
+button.traffic-maximize { background-color: #27C93F; }
+button.traffic-maximize:hover { background-color: #46DF5D; box-shadow: 0 0 7px rgba(39, 201, 63, 0.55); }
+
+/* Minimalist Left Sidebar */
+.virtus-sidebar {
+    background-color: #121126;
+    border-right: 1px solid #26244A;
+}
+
+.virtus-sidebar-title {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    color: #F4F2FF;
+}
+
+box.virtus-sidebar listbox.virtus-nav {
+    background-color: transparent;
+    background-image: none;
+    padding: 4px 10px;
+}
+
+box.virtus-sidebar listbox.virtus-nav > row {
+    border-radius: 9px;
+    margin: 2px 0;
+    padding: 8px 12px;
+    min-height: 36px;
+    background-color: transparent;
+    background-image: none;
+    color: #A9A5CF;
+    font-size: 13.5px;
+    font-weight: 500;
+    outline: none;
+    box-shadow: none;
+    transition: background-color 140ms ease, color 140ms ease;
+}
+
+box.virtus-sidebar listbox.virtus-nav > row image {
+    opacity: 0.78;
+}
+
+box.virtus-sidebar listbox.virtus-nav > row:hover {
+    background-color: rgba(110, 75, 255, 0.14);
+    background-image: none;
+    color: #F4F2FF;
+}
+
+box.virtus-sidebar listbox.virtus-nav > row:selected,
+box.virtus-sidebar listbox.virtus-nav > row:selected:focus {
+    background-color: #2A2457;
+    background-image: none;
+    color: #F4F2FF;
+    font-weight: 600;
+    box-shadow: none;
+}
+
+box.virtus-sidebar listbox.virtus-nav > row:selected image {
+    opacity: 1.0;
+}
+
+.source-pill-flatpak {
+    background-color: #2A2457;
+    color: #C9BCFF;
+    border: 1px solid #3A3766;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 10.5px;
+    font-weight: 700;
+}
+
+.source-pill-deb {
+    background-color: rgba(245, 158, 11, 0.14);
+    color: #FCD34D;
+    border: 1px solid rgba(245, 158, 11, 0.34);
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 10.5px;
+    font-weight: 700;
+}
+
+.monogram-text {
+    font-size: 17px;
+    font-weight: 800;
+    color: #F4F2FF;
+    letter-spacing: 0.5px;
+}
+
+/* Search Entry */
+entry.virtus-search {
+    background-color: #131228;
+    border: 1px solid #2A2850;
+    border-radius: 9px;
+    padding: 4px 12px;
+    color: #F4F2FF;
+    min-width: 340px;
+    transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+entry.virtus-search:focus-within {
+    background-color: #1B1A36;
+    border-color: #6E4BFF;
+}
+
+/* Store Hero & Hub Hero */
+.virtus-store-hero {
+    background-image: linear-gradient(125deg, #171630 0%, #241F52 55%, #372882 100%);
+    border-radius: 14px;
+    padding: 26px 28px;
+    border: 1px solid #3A3766;
+    box-shadow: 0 8px 26px rgba(5, 4, 16, 0.45);
+}
+
+.hub-hero {
+    background-image: linear-gradient(125deg, #171630 0%, #1F1D42 58%, #2A2457 100%);
+    border-radius: 14px;
+    padding: 20px 24px;
+    border: 1px solid #2A2850;
+    box-shadow: 0 8px 24px rgba(5, 4, 16, 0.38);
+}
+
+.virtus-store-hero-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #F4F2FF;
+}
+
+.virtus-store-hero-subtitle {
+    font-size: 13px;
+    color: #D6D3F0;
+}
+
+.hero-icon-tile {
+    background-color: rgba(244, 242, 255, 0.95);
+    border-radius: 12px;
+    padding: 10px;
+    min-width: 68px;
+    min-height: 68px;
+    box-shadow: 0 6px 18px rgba(5, 4, 16, 0.38);
+}
+
+button.hero-outline-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #F4F2FF;
+    border: 1px solid #3A3766;
+    border-radius: 9px;
+    padding: 6px 14px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 140ms ease;
+}
+
+button.hero-outline-btn:hover {
+    background-color: rgba(110, 75, 255, 0.25);
+    border-color: #B9A8FF;
+}
+
+/* Compact 3-Column App Card */
+button.app-card {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 12px;
+    padding: 13px 15px;
+    transition: all 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+button.app-card:hover {
+    background-color: #1F1D3E;
+    border-color: #6E4BFF;
+    box-shadow: 0 6px 20px rgba(5, 4, 16, 0.35);
+}
+
+.app-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #F4F2FF;
+}
+
+.app-card-dev {
+    font-size: 12px;
+    font-weight: 500;
+    color: #A9A5CF;
+}
+
+.app-card-summary {
+    font-size: 12.5px;
+    color: #D6D3F0;
+}
+
+.verified-badge {
+    color: #30D158;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* Widescreen Showcase Card */
+button.showcase-card {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 12px;
+    padding: 0;
+    transition: all 150ms ease;
+}
+
+button.showcase-card:hover {
+    border-color: #6E4BFF;
+    box-shadow: 0 8px 24px rgba(5, 4, 16, 0.42);
+}
+
+.showcase-caption-bar {
+    background-image: linear-gradient(180deg, rgba(15, 14, 31, 0.0) 0%, rgba(15, 14, 31, 0.94) 100%);
+    padding: 16px 14px 10px 14px;
+}
+
+.showcase-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #F4F2FF;
+}
+
+.showcase-sub {
+    font-size: 11.5px;
+    color: #D6D3F0;
+}
+
+/* Virtus Hub Cards & Selectors */
+.virtus-card {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 12px;
+    padding: 15px;
+    transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.virtus-card:hover {
+    border-color: #3A3766;
+}
+
+button.mc-selector-row {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 11px;
+    padding: 10px 12px;
+    transition: all 140ms ease;
+}
+
+button.mc-selector-row:hover {
+    background-color: #1F1D3E;
+    border-color: #3A3766;
+}
+
+button.mc-selector-row-active {
+    background-color: rgba(110, 75, 255, 0.18);
+    border: 1px solid #6E4BFF;
+    border-radius: 11px;
+    padding: 10px 12px;
+}
+
+button.layout-preset-card {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 11px;
+    padding: 12px 14px;
+    transition: all 140ms ease;
+}
+
+button.layout-preset-card:hover {
+    background-color: #1F1D3E;
+    border-color: #3A3766;
+}
+
+button.layout-preset-active {
+    background-color: rgba(110, 75, 255, 0.18);
+    border: 1px solid #6E4BFF;
+    border-radius: 11px;
+    padding: 12px 14px;
+}
+
+.virtus-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #F4F2FF;
+}
+
+.virtus-card-tagline {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    color: #B9A8FF;
+}
+
+.virtus-card-desc {
+    font-size: 12.5px;
+    color: #A9A5CF;
+}
+
+.metric-value {
+    font-size: 25px;
+    font-weight: 800;
+    color: #F4F2FF;
+}
+
+.metric-sub {
+    font-size: 12px;
+    color: #A9A5CF;
+}
+
+.temp-cool {
+    background-color: #2A2457;
+    color: #C9BCFF;
+    border: 1px solid #3A3766;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.temp-warm {
+    background-color: rgba(251, 191, 36, 0.13);
+    color: #FCD34D;
+    border: 1px solid rgba(251, 191, 36, 0.30);
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.temp-hot {
+    background-color: #3A1418;
+    color: #FFC0C0;
+    border: 1px solid #FF6B6B;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.virtus-tag {
+    background-color: #2A2457;
+    border: 1px solid #3A3766;
+    color: #C9BCFF;
+    border-radius: 7px;
+    padding: 3px 9px;
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.virtus-code-box {
+    background-color: #131228;
+    border: 1px solid #2A2850;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-family: monospace;
+    font-size: 12.5px;
+    color: #B9A8FF;
+}
+
+.mango-preview {
+    background-color: rgba(15, 14, 31, 0.92);
+    border: 1px solid #2A2850;
+    border-radius: 9px;
+    padding: 12px 14px;
+    font-family: monospace;
+    font-size: 12px;
+    color: #D6D3F0;
+}
+
+/* Interactive Mini Desktop Preview */
+.mini-desktop-frame {
+    background-image: linear-gradient(135deg, #0F0E1F 0%, #171630 55%, #241F52 100%);
+    border: 1px solid #2A2850;
+    border-radius: 12px;
+    padding: 0;
+    min-height: 165px;
+}
+
+.mini-topbar {
+    background-color: rgba(15, 14, 31, 0.88);
+    border-bottom: 1px solid #26244A;
+    padding: 4px 10px;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    font-size: 10.5px;
+    color: #D6D3F0;
+}
+
+.mini-window {
+    background-color: rgba(23, 22, 48, 0.94);
+    border: 1px solid #2A2850;
+    border-radius: 9px;
+    padding: 8px 10px;
+    min-width: 240px;
+    min-height: 76px;
+}
+
+.mini-dock {
+    background-color: rgba(27, 26, 54, 0.90);
+    border: 1px solid #3A3766;
+    border-radius: 12px;
+    padding: 5px 12px;
+}
+
+.mini-dot-r { background-color: #FF5F56; border-radius: 9999px; min-width: 8px; min-height: 8px; }
+.mini-dot-y { background-color: #FFBD2E; border-radius: 9999px; min-width: 8px; min-height: 8px; }
+.mini-dot-g { background-color: #27C93F; border-radius: 9999px; min-width: 8px; min-height: 8px; }
+
+/* LordOS-inspired Clean Primary & Ghost Buttons */
+button.virtus-btn-primary {
+    background-color: #6E4BFF;
+    color: #FFFFFF;
+    border: 1px solid rgba(185, 168, 255, 0.25);
+    border-radius: 9px;
+    padding: 6px 15px;
+    min-height: 32px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 140ms ease;
+}
+
+button.virtus-btn-primary:hover {
+    background-color: #5B3FE0;
+    box-shadow: 0 4px 14px rgba(110, 75, 255, 0.36);
+}
+
+button.virtus-btn-launch {
+    background-color: #6E4BFF;
+    color: #FFFFFF;
+    border: 1px solid rgba(185, 168, 255, 0.28);
+    border-radius: 9px;
+    padding: 6px 15px;
+    min-height: 32px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 140ms ease;
+}
+
+button.virtus-btn-launch:hover {
+    background-color: #5B3FE0;
+    box-shadow: 0 4px 14px rgba(110, 75, 255, 0.36);
+}
+
+button.virtus-btn-ghost {
+    background-color: #1B1A36;
+    color: #D6D3F0;
+    border: 1px solid #2A2850;
+    border-radius: 9px;
+    padding: 6px 13px;
+    min-height: 32px;
+    font-size: 12.5px;
+    font-weight: 500;
+    transition: all 140ms ease;
+}
+
+button.virtus-btn-ghost:hover {
+    background-color: #24224A;
+    color: #F4F2FF;
+    border-color: #3A3766;
+}
+
+button.virtus-btn-danger-ghost {
+    background-color: #1B1A36;
+    color: #FFC0C0;
+    border: 1px solid #3A2230;
+    border-radius: 9px;
+    padding: 5px 10px;
+    min-width: 30px;
+    min-height: 30px;
+    font-size: 12.5px;
+    font-weight: 500;
+    transition: all 140ms ease;
+}
+
+button.virtus-btn-danger-ghost:hover {
+    background-color: #3A1418;
+    border-color: #FF6B6B;
+    color: #FFC0C0;
+}
+
+/* Recessed Segmented Control Track */
+.segmented-track {
+    background-color: #131228;
+    border: 1px solid #2A2850;
+    border-radius: 9px;
+    padding: 3px;
+}
+
+button.segmented-btn {
+    background-color: transparent;
+    color: #A9A5CF;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    padding: 5px 11px;
+    font-size: 12.5px;
+    font-weight: 600;
+    transition: all 130ms ease;
+}
+
+button.segmented-btn:hover {
+    background-color: rgba(110, 75, 255, 0.12);
+    color: #F4F2FF;
+}
+
+button.segmented-btn-active {
+    background-color: #2A2457;
+    color: #F4F2FF;
+    border: 1px solid #6E4BFF;
+    border-radius: 7px;
+    padding: 5px 11px;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+button.accent-swatch {
+    min-width: 26px;
+    min-height: 26px;
+    padding: 0;
+    border-radius: 9999px;
+    border: 2px solid #3A3766;
+}
+
+button.swatch-0 { background-color: #6E4BFF; }
+button.swatch-1 { background-color: #B9A8FF; }
+button.swatch-2 { background-color: #3B82F6; }
+button.swatch-3 { background-color: #30D158; }
+button.swatch-4 { background-color: #FF5F56; }
+button.swatch-5 { background-color: #FFBD2E; }
+
+button.accent-swatch-active {
+    border: 3px solid #F4F2FF;
+    box-shadow: 0 0 10px rgba(185, 168, 255, 0.45);
+}
+
+/* Sliders */
+scale trough {
+    background-color: #26244A;
+    border-radius: 9999px;
+    min-height: 6px;
+}
+
+scale highlight {
+    background-color: #6E4BFF;
+    border-radius: 9999px;
+    min-height: 6px;
+}
+
+scale slider {
+    background-color: #F4F2FF;
+    border: 2px solid #6E4BFF;
+    border-radius: 9999px;
+    min-width: 15px;
+    min-height: 15px;
+}
+
+/* Status pills */
+.status-pill-ok {
+    background-color: #12301F;
+    color: #9BF0B6;
+    border: 1px solid #30D158;
+    border-radius: 9999px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.status-pill-warn {
+    background-color: rgba(255, 189, 46, 0.14);
+    color: #FCD34D;
+    border: 1px solid rgba(255, 189, 46, 0.34);
+    border-radius: 9999px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.section-heading {
+    font-size: 17.5px;
+    font-weight: 700;
+    color: #F4F2FF;
+}
+
+.detail-title {
+    font-size: 25px;
+    font-weight: 800;
+    color: #F4F2FF;
+}
+
+.detail-description {
+    font-size: 13.5px;
+    color: #D6D3F0;
+    line-height: 1.5;
+}
+
+.screenshot-frame {
+    background-color: #131228;
+    border: 1px solid #26244A;
+    border-radius: 10px;
+}
+
+.muted-text {
+    color: #A9A5CF;
+}
+
+scrollbar slider {
+    background-color: rgba(169, 165, 207, 0.28);
+    border-radius: 9999px;
+    min-width: 6px;
+    min-height: 6px;
+}
+
+scrollbar slider:hover {
+    background-color: rgba(110, 75, 255, 0.65);
+}
+
+/* Native Libadwaita Boxed Preferences Groups */
+list.boxed-list {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 12px;
+}
+
+list.boxed-list > row {
+    background-color: transparent;
+    border-bottom: 1px solid #26244A;
+    min-height: 52px;
+}
+
+list.boxed-list > row:last-child {
+    border-bottom: none;
+}
+
+/* Scenario Profile Cards */
+button.scenario-card {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 12px;
+    padding: 12px 14px;
+    transition: all 150ms ease;
+}
+
+button.scenario-card:hover {
+    background-color: #1F1D3E;
+    border-color: #3A3766;
+}
+
+button.scenario-card-active {
+    background-color: rgba(110, 75, 255, 0.18);
+    border: 1px solid #6E4BFF;
+    border-radius: 12px;
+    padding: 12px 14px;
+    box-shadow: 0 4px 16px rgba(110, 75, 255, 0.22);
+}
+
+/* Radial Gauge Typography */
+.gauge-center-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #F4F2FF;
+}
+
+.gauge-center-lbl {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.9px;
+    color: #A9A5CF;
+}
+
+/* Virtus OS Installer Styles */
+.installer-dot {
+    min-width: 8px;
+    min-height: 8px;
+    border-radius: 9999px;
+    background-color: #2A2850;
+    transition: all 160ms ease;
+}
+
+.installer-dot-active {
+    min-width: 22px;
+    min-height: 8px;
+    border-radius: 9999px;
+    background-color: #6E4BFF;
+}
+
+.installer-hero-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #F4F2FF;
+}
+
+.installer-hero-sub {
+    font-size: 14px;
+    color: #A9A5CF;
+}
+
+.partition-bar-wrap {
+    background-color: #131228;
+    border: 1px solid #2A2850;
+    border-radius: 8px;
+    padding: 4px;
+    min-height: 22px;
+}
+
+.partition-bar-efi {
+    background-color: #B9A8FF;
+    border-radius: 5px;
+    min-height: 14px;
+}
+
+.partition-bar-root {
+    background-color: #6E4BFF;
+    border-radius: 5px;
+    min-height: 14px;
+}
+
+.partition-bar-zram {
+    background-color: #30D158;
+    border-radius: 5px;
+    min-height: 14px;
+}
+
+.slide-card {
+    background-image: linear-gradient(135deg, rgba(110, 75, 255, 0.18) 0%, rgba(23, 22, 48, 0.96) 55%, rgba(42, 36, 87, 0.85) 100%);
+    border: 1px solid #2A2850;
+    border-radius: 14px;
+    padding: 24px;
+    min-height: 185px;
+}
+
+/* Split-Pane Installer Sidebar & Stepper */
+.installer-sidebar {
+    background-image: linear-gradient(180deg, #121126 0%, #0D0C1B 100%);
+    border-right: 1px solid #26244A;
+    min-width: 262px;
+}
+
+.installer-brand-sub {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    color: #A9A5CF;
+}
+
+button.stepper-btn {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 8px 10px;
+    transition: all 140ms ease;
+}
+
+button.stepper-btn:hover {
+    background-color: rgba(110, 75, 255, 0.12);
+}
+
+button.stepper-btn-active {
+    background-image: linear-gradient(90deg, rgba(110, 75, 255, 0.26) 0%, rgba(42, 36, 87, 0.55) 100%);
+    border: 1px solid #6E4BFF;
+    border-radius: 10px;
+    padding: 8px 10px;
+}
+
+button.stepper-btn-done {
+    background-color: rgba(48, 209, 88, 0.09);
+    border: 1px solid rgba(48, 209, 88, 0.28);
+    border-radius: 10px;
+    padding: 8px 10px;
+}
+
+.step-circle {
+    min-width: 24px;
+    min-height: 24px;
+    border-radius: 9999px;
+    background-color: #26244A;
+    color: #A9A5CF;
+    font-size: 11.5px;
+    font-weight: 700;
+}
+
+.step-circle-active {
+    min-width: 24px;
+    min-height: 24px;
+    border-radius: 9999px;
+    background-color: #6E4BFF;
+    color: #FFFFFF;
+    font-size: 11.5px;
+    font-weight: 800;
+}
+
+.step-circle-done {
+    min-width: 24px;
+    min-height: 24px;
+    border-radius: 9999px;
+    background-color: #12301F;
+    color: #9BF0B6;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.step-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #F4F2FF;
+}
+
+.step-subtitle {
+    font-size: 11px;
+    color: #A9A5CF;
+}
+
+.installer-hw-box {
+    background-color: rgba(23, 22, 48, 0.86);
+    border: 1px solid #2A2850;
+    border-radius: 12px;
+    padding: 12px;
+    color: #D6D3F0;
+}
+
+.installer-welcome-hero {
+    background-image: linear-gradient(135deg, rgba(110, 75, 255, 0.18) 0%, #171630 52%, #241F52 100%);
+    border: 1px solid #3A3766;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.readiness-pill {
+    background-color: #12301F;
+    border: 1px solid #30D158;
+    border-radius: 9999px;
+    padding: 4px 11px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #9BF0B6;
+}
+
+.readiness-pill-info {
+    background-color: #2A2457;
+    border: 1px solid #6E4BFF;
+    border-radius: 9999px;
+    padding: 4px 11px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #C9BCFF;
+}
+
+.installer-feature-card {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.installer-footer-bar {
+    background-color: #0D0C1B;
+    border-top: 1px solid #26244A;
+    padding: 14px 26px;
+}
+
+button.starter-app-btn {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 12px;
+    padding: 10px 12px;
+    transition: all 140ms ease;
+}
+
+button.starter-app-btn:hover {
+    background-color: #1F1D3E;
+    border-color: #3A3766;
+}
+
+button.starter-app-btn-active {
+    background-color: rgba(110, 75, 255, 0.18);
+    border: 1px solid #6E4BFF;
+    border-radius: 12px;
+    padding: 10px 12px;
+}
+
+.partition-chip {
+    background-color: #2A2457;
+    border: 1px solid #3A3766;
+    border-radius: 7px;
+    padding: 3px 8px;
+    font-size: 11px;
+    color: #C9BCFF;
+}
+
+.partition-bar-existing {
+    background-color: #3A3766;
+    border-radius: 5px;
+    min-height: 14px;
+}
+
+.partition-bar-luks {
+    background-color: #F59E0B;
+    border-radius: 5px;
+    min-height: 14px;
+}
+
+button.avatar-pick-btn {
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 9999px;
+    border: 2px solid #2A2850;
+    background-color: #1B1A36;
+    font-weight: 800;
+    font-size: 15px;
+    color: #F4F2FF;
+}
+
+button.avatar-pick-btn-active {
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 9999px;
+    border: 2px solid #B9A8FF;
+    background-image: linear-gradient(135deg, #6E4BFF 0%, #5B3FE0 100%);
+    font-weight: 800;
+    font-size: 15px;
+    color: #FFFFFF;
+}
+
+.pw-bar-track {
+    background-color: #26244A;
+    border-radius: 9999px;
+    min-height: 6px;
+}
+
+.pw-bar-weak {
+    background-color: #FF6B6B;
+    border-radius: 9999px;
+    min-height: 6px;
+}
+
+.pw-bar-medium {
+    background-color: #FFBD2E;
+    border-radius: 9999px;
+    min-height: 6px;
+}
+
+.pw-bar-strong {
+    background-color: #30D158;
+    border-radius: 9999px;
+    min-height: 6px;
+}
+
+.install-log-view {
+    background-color: #131228;
+    color: #C9BCFF;
+    font-family: monospace;
+    font-size: 11.5px;
+    border: 1px solid #26244A;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Interactive Live Desktop Preview ("Testar Virtus OS") */
+.live-desktop-root {
+    background-image: linear-gradient(135deg, #0F0E1F 0%, #171630 55%, #241F52 100%);
+}
+
+.live-topbar {
+    background-color: rgba(15, 14, 31, 0.88);
+    border-bottom: 1px solid #26244A;
+    padding: 6px 14px;
+}
+
+button.live-ws-pill {
+    min-width: 24px;
+    min-height: 20px;
+    border-radius: 9999px;
+    background-color: #1B1A36;
+    border: 1px solid #2A2850;
+    color: #D6D3F0;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 0 8px;
+}
+
+button.live-ws-pill-active {
+    min-width: 30px;
+    min-height: 20px;
+    border-radius: 9999px;
+    background-color: #6E4BFF;
+    border: none;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 0 10px;
+}
+
+.live-metric-chip {
+    background-color: #1B1A36;
+    border: 1px solid #2A2850;
+    border-radius: 9999px;
+    padding: 2px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #D6D3F0;
+}
+
+.live-glass-window {
+    background-color: rgba(23, 22, 48, 0.90);
+    border: 1px solid #2A2850;
+    border-radius: 16px;
+    box-shadow: 0 20px 54px rgba(5, 4, 16, 0.62);
+}
+
+.live-glass-header {
+    background-color: rgba(15, 14, 31, 0.55);
+    border-bottom: 1px solid #26244A;
+    padding: 10px 14px;
+}
+
+.live-dock {
+    background-color: rgba(15, 14, 31, 0.88);
+    border: 1px solid #2A2850;
+    border-radius: 20px;
+    padding: 8px 12px;
+    box-shadow: 0 14px 36px rgba(5, 4, 16, 0.60);
+}
+
+button.live-dock-item {
+    background-color: #1B1A36;
+    border: 1px solid #2A2850;
+    border-radius: 13px;
+    padding: 7px;
+    transition: all 140ms ease;
+}
+
+button.live-dock-item:hover {
+    background-color: rgba(110, 75, 255, 0.25);
+    border-color: #6E4BFF;
+}
+
+/* Flagship Welcome / CachyOS Hello / Layout Switcher Styles */
+.hub-art-banner {
+    border-radius: 16px;
+    border: 1px solid #2A2850;
+    box-shadow: 0 10px 28px rgba(5, 4, 16, 0.42);
+}
+
+.hub-art-scrim {
+    background-image: linear-gradient(125deg, rgba(15, 14, 31, 0.90) 0%, rgba(23, 22, 48, 0.78) 55%, rgba(42, 36, 87, 0.86) 100%);
+    padding: 20px 24px;
+}
+
+button.pika-tile {
+    background-color: #171630;
+    border: 1px solid #26244A;
+    border-radius: 13px;
+    padding: 13px 15px;
+    transition: all 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+button.pika-tile:hover {
+    background-color: #1F1D3E;
+    border-color: #6E4BFF;
+    box-shadow: 0 6px 18px rgba(5, 4, 16, 0.34);
+}
+
+.pika-icon-badge {
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 11px;
+    background-color: #2A2457;
+    border: 1px solid #3A3766;
+    color: #C9BCFF;
+}
+
+.pika-icon-badge-green {
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 11px;
+    background-color: #12301F;
+    border: 1px solid #30D158;
+    color: #9BF0B6;
+}
+
+.pika-icon-badge-cyan {
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 11px;
+    background-color: #2A2457;
+    border: 1px solid #6E4BFF;
+    color: #B9A8FF;
+}
+
+button.zorin-layout-card {
+    background-color: #171630;
+    border: 1.5px solid #26244A;
+    border-radius: 14px;
+    padding: 12px;
+    transition: all 150ms ease;
+}
+
+button.zorin-layout-card:hover {
+    background-color: #1F1D3E;
+    border-color: #3A3766;
+}
+
+button.zorin-layout-card-active {
+    background-color: rgba(110, 75, 255, 0.18);
+    border: 2px solid #6E4BFF;
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 6px 20px rgba(110, 75, 255, 0.24);
+}
+
+.mini-desk-canvas {
+    border-radius: 10px;
+    border: 1px solid #2A2850;
+    background-image: linear-gradient(135deg, #0F0E1F 0%, #1B1A36 52%, #2A2457 100%);
+    min-height: 104px;
+}
+
+.mini-panel-strip {
+    background-color: rgba(15, 14, 31, 0.88);
+    min-height: 14px;
+    padding: 2px 6px;
+}
+
+.mini-win-box {
+    background-color: rgba(27, 26, 54, 0.92);
+    border: 1px solid #3A3766;
+    border-radius: 7px;
+    min-width: 96px;
+    min-height: 50px;
+}
+
+.mini-dock-pill {
+    background-color: rgba(15, 14, 31, 0.88);
+    border: 1px solid #3A3766;
+    border-radius: 9999px;
+    padding: 3px 10px;
+    min-height: 14px;
+}
+
+/* Flagship Illustrated Installer Left Panel & Language Cards */
+.installer-art-panel {
+    min-width: 300px;
+    border-right: 1px solid #26244A;
+}
+
+.installer-art-scrim {
+    background-image: linear-gradient(180deg, rgba(15, 14, 31, 0.78) 0%, rgba(17, 16, 36, 0.68) 45%, rgba(13, 12, 27, 0.92) 100%);
+    padding: 20px 18px;
+}
+
+.installer-stage-glass {
+    background-color: rgba(23, 22, 48, 0.78);
+    border: 1px solid #2A2850;
+    border-radius: 14px;
+    padding: 14px;
+}
+
+button.lang-card {
+    background-color: #171630;
+    border: 1.5px solid #26244A;
+    border-radius: 12px;
+    padding: 12px 14px;
+    transition: all 140ms ease;
+}
+
+button.lang-card:hover {
+    background-color: #1F1D3E;
+    border-color: #3A3766;
+}
+
+button.lang-card-active {
+    background-color: rgba(110, 75, 255, 0.18);
+    border: 2px solid #6E4BFF;
+    border-radius: 12px;
+    padding: 12px 14px;
+}

@@ -1,0 +1,14 @@
+[SddmGreeterTheme]
+Name=Virtus SDDM
+Description=Minimalist dark glass login screen for Virtus OS
+Author=Virtus OS Team
+Copyright=(c) 2026 Virtus OS
+License=GPL-3.0
+Type=sddm-theme
+Version=0.1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=virtus-sddm
+Theme-API=2.0
+QtVersion=6

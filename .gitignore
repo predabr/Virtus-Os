@@ -1,0 +1,8 @@
+dist/
+work/
+*.iso
+*.squashfs
+__pycache__/
+*.pyc
+.venv/
+*.log

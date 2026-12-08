@@ -1,0 +1,14 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Virtus OS Team"
+      }
+    ],
+    "Description": "Decoração minimalista escura com botões circulares vermelho, amarelo e verde",
+    "Id": "VirtusTrafficLight",
+    "License": "GPL-3.0",
+    "Name": "Virtus Traffic Light",
+    "Version": "0.1.0"
+  }
+}

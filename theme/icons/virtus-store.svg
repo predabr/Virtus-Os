@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="storeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#00C6E0"/>
+    </linearGradient>
+    <linearGradient id="bagBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0.90"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#storeBg)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6"/>
+
+  <!-- Shopping Handle -->
+  <path d="M192 178 C192 126 320 126 320 178" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-opacity="0.92"/>
+
+  <!-- Minimalist Bag Body -->
+  <rect x="128" y="176" width="256" height="218" rx="44" fill="url(#bagBody)"/>
+
+  <!-- Crisp Virtus V Cut Mark -->
+  <path d="M190 232 L256 346 L322 232 L286 232 L256 288 L226 232 Z" fill="url(#storeBg)"/>
+</svg>

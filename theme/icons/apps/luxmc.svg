@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="lxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131624"/>
+      <stop offset="100%" stop-color="#221944"/>
+    </linearGradient>
+    <linearGradient id="lxTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="lxLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="lxRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#lxBg)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="6"/>
+  <!-- Isometric Voxel Cube -->
+  <polygon points="256,104 388,180 256,256 124,180" fill="url(#lxTop)"/>
+  <polygon points="124,180 256,256 256,408 124,332" fill="url(#lxLeft)"/>
+  <polygon points="388,180 256,256 256,408 388,332" fill="url(#lxRight)"/>
+  <!-- Glowing L Prism Mark -->
+  <path d="M180 218 L180 326 L236 358 L236 322 L212 308 L212 236 Z" fill="#FFFFFF" fill-opacity="0.92"/>
+</svg>
